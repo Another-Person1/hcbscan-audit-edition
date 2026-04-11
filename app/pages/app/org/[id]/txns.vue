@@ -130,6 +130,14 @@
           }}
           loaded
         </p>
+        <div class="mt-4">
+          <NuxtLink
+            :to="`/app/org/${orgId}/forensics`"
+            class="inline-flex items-center justify-center rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2 text-sm font-medium text-amber-200 hover:bg-amber-500/20 transition-colors"
+          >
+            Open forensic report
+          </NuxtLink>
+        </div>
       </div>
 
       <div class="bg-zinc-900 rounded-lg overflow-hidden">

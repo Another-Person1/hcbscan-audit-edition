@@ -1,0 +1,4 @@
+txn_id,vendor,amount_cents,flags,is_verified,receipt_url
+txn_demo_001,"Bambu Lab",16900,"",true,"https://example.com/receipt/1"
+txn_demo_002,"OpenAI",4200,"[AI/INFRA] [UNVERIFIED]",false,
+txn_demo_003,"Wine Cellar Inn",8900,"[LUXURY]",true,"https://example.com/receipt/3"
